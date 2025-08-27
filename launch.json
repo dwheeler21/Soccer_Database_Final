@@ -1,0 +1,72 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+    {
+        "name": "Debugpy: Load 2011 Academy Boys_Galaxy 2011 B_2025-05-15_E64_home_2025_spring.xml",
+        "type": "debugpy",           
+        "request": "launch",
+        "program": "${file}",
+        "console": "integratedTerminal",
+        "args": ["--xmlfile", "CCSC 2011 Academy Boys_Galaxy 2011 B_2025-05-15_E64_home_2025_spring.xml", "--xmlschema", "hudl-schema.xsd", "--logdir", "logs/", "--xmldir", "data/",  "--hudl_clubname", "Chicago City Soccer Club", "--db_host", "localhost", "--db_port", "3306", "--db_user", "ccsc", "--db_password", "password", "--db_name", "ccsc", "--goalkeeper_first_name", "Goalkeeper",  "--auditmode", "False" ]
+    }
+    {
+        "name": "Debugpy: Load CCSC 2011 B Academy Boys_Chicago Inter B11_2025-05-13_YSSL_home_2025_spring.xml",
+        "type": "debugpy",           
+        "request": "launch",
+        "program": "${file}",
+        "console": "integratedTerminal",
+        "args": ["--xmlfile", "CCSC 2011 B Academy Boys_Chicago Inter B11_2025-05-13_YSSL_home_2025_spring.xml", "--xmlschema", "hudl-schema.xsd", "--logdir", "logs/", "--xmldir", "data/",  "--hudl_clubname", "Chicago City Soccer Club", "--db_host", "localhost", "--db_port", "3306", "--db_user", "ccsc", "--db_password", "password", "--db_name", "ccsc", "--goalkeeper_first_name", "Goalkeeper", "--auditmode", "False"]
+    }
+    {
+        "name": "Debugpy: Load CCSC 2011 B Academy Boys_Kics 2011_2025-05-13_YSSL_home_2025_spring.xml",
+        "type": "debugpy",           
+        "request": "launch",
+        "program": "${file}",
+        "console": "integratedTerminal",
+        "args": ["--xmlfile", "CCSC 2011 B Academy Boys_Kics 2011_2025-05-13_YSSL_home_2025_spring.xml", "--xmlschema", "hudl-schema.xsd", "--logdir", "logs/", "--xmldir", "data/", "--hudl_clubname", "Chicago City Soccer Club", "--db_host", "localhost", "--db_port", "3306", "--db_user", "ccsc", "--db_password", "password", "--db_name", "ccsc", "--goalkeeper_first_name", "Goalkeeper", "--auditmode", "False"]
+    }   
+    {
+        "name": "Debugpy: Load CCSC 06-07 Academy Boys_Kics 07-07_2025-05-15_ECNL_home_2025_spring.xml",
+        "type": "debugpy",           
+        "request": "launch",
+        "program": "${file}",
+        "console": "integratedTerminal",
+        "args": ["--xmlfile", "CCSC 06-07 Academy Boys_Kics 07-07_2025-05-15_ECNL_home_2025_spring.xml", "--xmlschema", "hudl-schema.xsd", "--logdir", "logs/", "--xmldir", "data/", "--hudl_clubname", "Chicago City Soccer Club", "--db_host", "localhost", "--db_port", "3306", "--db_user", "ccsc", "--db_password", "password", "--db_name", "ccsc", "--goalkeeper_first_name", "Goalkeeper", "--auditmode", "False"]
+    } 
+    {
+        "name": "Debugpy: CCSC 2011 Academy Boys_Libertyville 2011_2025-05-13_ENCL_home_2025_spring.xml",
+        "type": "debugpy",           
+        "request": "launch",
+        "program": "${file}",
+        "console": "integratedTerminal",
+        "args": ["--xmlfile", "CCSC 2011 Academy Boys_Libertyville 2011_2025-05-13_ENCL_home_2025_spring.xml", "--xmlschema", "hudl-schema.xsd", "--logdir", "logs/", "--xmldir", "data/", "--hudl_clubname", "Chicago City Soccer Club", "--db_host", "localhost", "--db_port", "3306", "--db_user", "ccsc", "--db_password", "password", "--db_name", "ccsc", "--goalkeeper_first_name", "Goalkeeper", "--auditmode", "False"]
+    } 
+    {
+        "name": "Debugpy: CCSC 2011 B Academy Boys_Inter Chicago B11_2025-05-13_YSSL_home_2025_spring.xml",
+        "type": "debugpy",           
+        "request": "launch",
+        "program": "${file}",
+        "console": "integratedTerminal",
+        "args": ["--xmlfile", "CCSC 2011 B Academy Boys_Inter Chicago B11_2025-05-13_YSSL_home_2025_spring.xml", "--xmlschema", "hudl-schema.xsd", "--logdir", "logs/", "--xmldir", "data/", "--hudl_clubname", "Chicago City Soccer Club", "--db_host", "localhost", "--db_port", "3306", "--db_user", "ccsc", "--db_password", "password", "--db_name", "ccsc", "--goalkeeper_first_name", "Goalkeeper", "--auditmode", "False"]
+    }  
+    {
+        "name": "Debugpy: CCSC 2011 B Academy Boys_Chicago Fire 2011_2025-05-13_ECNL_home_2025_spring.xml",
+        "type": "debugpy",           
+        "request": "launch",
+        "program": "${file}",
+        "console": "integratedTerminal",
+        "args": ["--xmlfile", "CCSC 2011 B Academy Boys_Chicago Fire 2011_2025-05-13_ECNL_home_2025_spring.xml", "--xmlschema", "hudl-schema.xsd", "--logdir", "logs/", "--xmldir", "data/", "--hudl_clubname", "Chicago City Soccer Club", "--db_host", "localhost", "--db_port", "3306", "--db_user", "ccsc", "--db_password", "password", "--db_name", "ccsc", "--goalkeeper_first_name", "Goalkeeper", "--auditmode", "False"]
+    }   
+    {
+        "name": "Debugpy: CCSC 2011 Academy Boys_WIU FC 2011_2025-05-13_ENCL_home_2025_spring.xml",
+        "type": "debugpy",           
+        "request": "launch",
+        "program": "${file}",
+        "console": "integratedTerminal",
+        "args": ["--xmlfile", "CCSC 2011 Academy Boys_WIU FC 2011_2025-05-13_ENCL_home_2025_spring.xml", "--xmlschema", "hudl-schema.xsd", "--logdir", "logs/", "--xmldir", "data/", "--hudl_clubname", "Chicago City Soccer Club", "--db_host", "localhost", "--db_port", "3306", "--db_user", "ccsc", "--db_password", "password", "--db_name", "ccsc", "--goalkeeper_first_name", "Goalkeeper", "--auditmode", "False"]
+    }                                 
+    ]
+}
